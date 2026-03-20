@@ -1,0 +1,54 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# IDEs/Editors
+.vscode/*
+!.vscode/extensions.json
+.idea
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Environment Variables
+.env
+.env.local
+.env.*.local
+!.env.example
+
+# Build Artifacts
+dist
+dist-ssr
+build
+out
+stats.html
+
+# Dependencies
+node_modules
+pnp.js
+.pnp.js
+.yarn/cache
+.yarn/unplugged
+.yarn/build-state.json
+.yarn/install-state.gz
+.pnp.*
+
+# Testing
+coverage
+__snapshots__
+.nyc_output
+
+# Project Specific
+.contentlayer
+.next
+.vercel
