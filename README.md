@@ -61,7 +61,16 @@
     cd oa
     ```
 
-2.  **启动容器服务**:
+2.  **编译前端**:
+    由于 Docker Compose 中的 Nginx 直接映射了前端的 `dist` 目录，启动前需要先编译：
+    ```bash
+    cd frontend
+    npm install
+    npm run build
+    cd ..
+    ```
+
+3.  **启动容器服务**:
     ```bash
     docker-compose up -d
     ```
